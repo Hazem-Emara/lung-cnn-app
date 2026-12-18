@@ -1,0 +1,13 @@
+{
+  "classes": [
+    "lung_aca",
+    "lung_n",
+    "lung_scc"
+  ],
+  "friendly": [
+    "Lung Adenocarcinoma",
+    "Normal Lung Tissue",
+    "Lung Squamous Cell Carcinoma"
+  ],
+  "img_size": 128
+}

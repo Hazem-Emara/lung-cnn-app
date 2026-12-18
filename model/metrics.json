@@ -1,0 +1,39 @@
+{
+  "test_accuracy": 0.9277777777777778,
+  "report": {
+    "lung_aca": {
+      "precision": 0.8309859154929577,
+      "recall": 0.9833333333333333,
+      "f1-score": 0.9007633587786259,
+      "support": 120.0
+    },
+    "lung_n": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "lung_scc": {
+      "precision": 0.9795918367346939,
+      "recall": 0.8,
+      "f1-score": 0.8807339449541285,
+      "support": 120.0
+    },
+    "accuracy": 0.9277777777777778,
+    "macro avg": {
+      "precision": 0.9368592507425505,
+      "recall": 0.9277777777777777,
+      "f1-score": 0.9271657679109181,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 0.9368592507425505,
+      "recall": 0.9277777777777778,
+      "f1-score": 0.9271657679109181,
+      "support": 360.0
+    }
+  },
+  "n_train": 1680,
+  "n_val": 360,
+  "n_test": 360
+}
